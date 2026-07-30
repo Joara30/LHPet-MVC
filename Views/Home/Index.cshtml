@@ -1,0 +1,81 @@
+@{
+    ViewData["Title"] = "Clientes e Fornecedores";
+}
+
+<section class="hero-panel mb-4">
+    <span class="eyebrow">Gestão veterinária</span>
+    <h2>Sistema de Controle Interno — LH Pet</h2>
+    <p class="mb-0">Consulta dos clientes, seus pacientes e dos fornecedores cadastrados.</p>
+</section>
+
+<section class="table-card mb-4">
+    <div class="table-card__heading">
+        <div>
+            <span class="eyebrow">Cadastros</span>
+            <h3>Lista de clientes</h3>
+        </div>
+        <span class="badge text-bg-primary">@ViewBag.listaClientes.Count registros</span>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-hover table-sm table-bordered align-middle caption-top mb-0">
+            <caption>Clientes e seus pacientes cadastrados</caption>
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">Id</th>
+                    <th scope="col">Nome</th>
+                    <th scope="col">CPF</th>
+                    <th scope="col">E-mail</th>
+                    <th scope="col">Paciente (pet)</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in ViewBag.listaClientes)
+                {
+                    <tr>
+                        <th scope="row">@item.Id</th>
+                        <td>@item.Nome</td>
+                        <td>@item.Cpf</td>
+                        <td><a href="mailto:@item.Email">@item.Email</a></td>
+                        <td>@item.Paciente</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section class="table-card">
+    <div class="table-card__heading">
+        <div>
+            <span class="eyebrow">Parceiros</span>
+            <h3>Lista de fornecedores</h3>
+        </div>
+        <span class="badge text-bg-primary">@ViewBag.listaFornecedores.Count registros</span>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-hover table-sm table-bordered align-middle caption-top mb-0">
+            <caption>Fornecedores cadastrados</caption>
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">Id</th>
+                    <th scope="col">Nome</th>
+                    <th scope="col">CNPJ</th>
+                    <th scope="col">E-mail</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in ViewBag.listaFornecedores)
+                {
+                    <tr>
+                        <th scope="row">@item.Id</th>
+                        <td>@item.Nome</td>
+                        <td>@item.Cnpj</td>
+                        <td><a href="mailto:@item.Email">@item.Email</a></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</section>

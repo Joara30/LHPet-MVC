@@ -1,0 +1,91 @@
+html {
+  font-size: 15px;
+}
+
+body {
+  background: #f4f7fb;
+  color: #172033;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #0a345e, #0e6b75);
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(10, 52, 94, 0.2);
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.hero-panel,
+.table-card {
+  background: #fff;
+  border: 1px solid #dce4ef;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(23, 32, 51, 0.07);
+}
+
+.hero-panel {
+  padding: 28px;
+  border-left: 6px solid #0e6b75;
+}
+
+.hero-panel h2,
+.table-card h3 {
+  font-weight: 750;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 4px;
+  color: #0e6b75;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.table-card {
+  overflow: hidden;
+}
+
+.table-card__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 24px 14px;
+}
+
+.table-card__heading h3 {
+  margin: 0;
+}
+
+.table caption {
+  padding-left: 24px;
+  color: #5f6b7c;
+}
+
+.table th,
+.table td {
+  padding: 0.7rem 0.85rem;
+}
+
+.table a {
+  color: #0b6470;
+}
+
+@media (max-width: 600px) {
+  .table-card__heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

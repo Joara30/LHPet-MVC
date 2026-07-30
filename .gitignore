@@ -1,0 +1,13 @@
+## .NET
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Sistema operacional
+.DS_Store
+Thumbs.db
